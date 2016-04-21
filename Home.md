@@ -9,3 +9,5 @@ EVCrane is created by Daniyaal Beg
 ## Contents
 [Libraries Used](https://github.com/Daniyaalbeg/EV-Crane/wiki/Libraries-Used)
 
+[Construction](https://github.com/Daniyaalbeg/EV-Crane/wiki/Construction)
+

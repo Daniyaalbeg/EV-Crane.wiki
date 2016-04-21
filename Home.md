@@ -6,6 +6,8 @@ It is also fully controllable with a gyro controller.
 
 EVCrane is created by Daniyaal Beg
 
+Find a video of the robot in action [here](https://youtu.be/Pbz_muPvpGQ)
+
 ## Contents
 [Libraries Used](https://github.com/Daniyaalbeg/EV-Crane/wiki/Libraries-Used)
 

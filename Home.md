@@ -13,3 +13,5 @@ EVCrane is created by Daniyaal Beg
 
 [The Program](https://github.com/Daniyaalbeg/EV-Crane/wiki/EVcrane's-Program)
 
+[The Crash](https://github.com/Daniyaalbeg/EV-Crane/wiki/What-went-wrong...)
+
